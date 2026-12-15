@@ -7,7 +7,7 @@ https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Mega" tvg-name="Mega HD" tvg-logo="https://megamedia.cl/sites/default/files/2022-11/mega2.png" group-title="Chile",MEGA 2
 http://45.4.3.177:9999/play/a0f5
 #EXTINF:-1 tvg-id="Mega" tvg-name="Mega HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f7/Mega_Ficci%C3%B3n_logo.png" group-title="Chile",MEGA Ficción
-http://38.7.195.44:8000/play/a0ed
+
 #EXTINF:-1 tvg-id="Chilevision" tvg-name="CHV HD >3<" tvg-logo="https://images.seeklogo.com/logo-png/49/1/chilevision-logo-png_seeklogo-491155.png" group-title="Chile",CHV HD
 http://167.249.29.104:8000/play/a0a2/index.m3u8
 #EXTINF:-1 tvg-id="Chilevision" tvg-name="CHV HD >3<" tvg-logo="https://images.seeklogo.com/logo-png/49/1/chilevision-logo-png_seeklogo-491155.png" group-title="Chile",CHV HD opc2
@@ -24,7 +24,7 @@ https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
 #EXTINF:-1 tvg-id="TVN" tvg-name="TVN HD >2<" tvg-logo="https://logos-world.net/wp-content/uploads/2023/04/Television-Nacional-de-Chile-Logo-2016.png" group-title="Chile",TVN HD
 http://45.160.12.200:8008/play/064
 #EXTINF:-1 tvg-id="TVN" tvg-name="TVN HD >2<" tvg-logo="https://logos-world.net/wp-content/uploads/2023/04/Television-Nacional-de-Chile-Logo-2016.png" group-title="Chile",TVN HD >Opc 2<
-http://181.78.88.113:9800/play/a09f/index.m3u8
+http://45.4.3.177:9999/play/a0fr 
 #EXTINF:-1 tvg-id="La Red" tvg-name="La Red HD >2<" tvg-logo="https://i.ibb.co/CPv2QrY/images.png" group-title="Chile",La Red HD
 http://45.160.12.200:8008/play/062
 #EXTINF:-1 tvg-id="La Red" tvg-name="La Red HD >2<" tvg-logo="https://i.ibb.co/CPv2QrY/images.png" group-title="Chile",La Red HD >Opc 2<
@@ -33,7 +33,7 @@ http://45.160.12.200:8008/play/062
 http://45.160.12.200:8008/play/063
 #EXTINF:-1 tvg-id="TV+" tvg-name="TV+ HD >3<" tvg-logo="https://tvdaldia.cl/CDN/media/epg/canales/tvmas.png" group-title="Chile",TV+ HD >Opc 2<
 #EXTINF:-1 tvg-id="TV+" tvg-name="TVMas2" tvg-logo="https://iili.io/KXgAR6u.th.png" group-title="Chile",TVMAS2
-http://181.78.88.113:9800/play/a07e/index.m3u8
+http://167.249.29.106:8000/play/a04r/index.m3u8
 #EXTINF:-1 tvg-id="Zona Latina" tvg-name="Zona Latina >2<" tvg-logo="https://davinci.zappingtv.com/gato/media/256/canales/color/zonalatinacl.jpg" group-title="Chile",Zona Latina
 http://45.4.3.177:9999/play/a04s
 
@@ -42,7 +42,7 @@ http://45.4.3.177:9999/play/a04s
 #EXTINF:-1 tvg-id="TNT Sports" tvg-name="TNT Sports HD >3<" tvg-logo="https://i.ibb.co/9n3QkNJ/images.png" group-title="Deportes Chile",TNT Sports Premium HD 
 http://45.4.3.177:9999/play/a09j
 #EXTINF:-1 tvg-id="TNT Sports" tvg-name="TNT Sports HD >2<" tvg-logo="https://i.ibb.co/9n3QkNJ/images.png" group-title="Deportes Chile",TNT Sports Premium Opc2
-http://38.210.105.10:8000/play/a0fn/index.m3u8
+http://45.160.12.200:8008/play/233
 #EXTINF:-1 tvg-id="TNT Sports" tvg-name="TNT Sports HD >2<" tvg-logo="https://i.ibb.co/9n3QkNJ/images.png" group-title="Deportes Chile",TNT Sports 
 http://45.4.3.177:9999/play/a0bi
 
@@ -75,73 +75,73 @@ http://45.188.229.33:8000/play/a1ix/index.m3u8
 #EXTINF:-1 tvg-id="Studio Universal" tvg-name="Studio Universal >tv.pro<" tvg-logo="https://i.pinimg.com/originals/dd/99/fc/dd99fc82de9c63d52da2d07dfff34dd7.jpg" group-title="Cine",Studio Universal 
 
 #EXTINF:-1 tvg-id="Studio Universal" tvg-name="Studio Universal >tv.pro<" tvg-logo="https://i.pinimg.com/originals/dd/99/fc/dd99fc82de9c63d52da2d07dfff34dd7.jpg" group-title="Cine",Studio Universal >Opc 2<
-http://38.7.195.44:8000/play/a0a5
+http://45.160.12.200:8008/play/098 
 #EXTINF:-1 tvg-id="Lifetime" tvg-name="Lifetime >2<" tvg-logo="https://logowik.com/content/uploads/images/lifetime-tv-new-20202036.jpg" group-title="Cine",Lifetime 
-http://38.7.195.44:8000/play/a076
+http://45.160.12.200:8008/play/100
 #EXTINF:-1 tvg-id="HBO" tvg-name="HBO HD >2<" tvg-logo="https://download.logo.wine/logo/HBO/HBO-Logo.wine.png" group-title="Cine",HBO HD 
-http://38.7.195.44:8000/play/a0g4
+http://45.160.12.200:8008/play/017
 #EXTINF:-1 tvg-id="HBO" tvg-name="HBO pop" tvg-logo="https://download.logo.wine/logo/HBO/HBO-Logo.wine.png" group-title="Cine",HBO pop
-http://38.7.195.44:8000/play/a0g1
+http://45.160.12.200:8008/play/128
 #EXTINF:-1 tvg-id="HBO Family" tvg-name="HBO Family HD >2<" tvg-logo="https://brandslogos.com/wp-content/uploads/thumbs/hbo-family-logo-black-and-white.png" group-title="Cine",HBO Family HD 
-http://38.7.195.44:8000/play/a0g2
+http://45.160.12.200:8008/play/018
 #EXTINF:-1 tvg-id="HBO Xtreme" tvg-name="HBO Xtreme HD >2<" tvg-logo="https://www.telbo.net/wp-content/uploads/2020/05/HBO-EXTREME.jpg" group-title="Cine",HBO Xtreme HD 
-http://38.7.195.44:8000/play/a0g3
+http://45.160.12.200:8008/play/020
 #EXTINF:-1 tvg-id="Paramount" tvg-name="Paramount HD >2<" tvg-logo="https://logodownload.org/wp-content/uploads/2021/03/paramount-plus-logo-0.png" group-title="Cine",Paramount HD 
 
 #EXTINF:-1 tvg-id="" tvg-name="Cinecanal" tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/hbo-2-logo-png-transparent.png" group-title="Cine",Cinecanal
-http://38.7.195.44:8000/play/a0g8
+http://45.160.12.200:8008/play/107
 #EXTINF:-1 tvg-id="" tvg-name="Golden edge" tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/hbo-2-logo-png-transparent.png" group-title="Cine",Golden edge
-http://38.7.195.44:8000/play/a0e9
+http://45.160.12.200:8008/play/113
 #EXTINF:-1 tvg-id="" tvg-name="Golden HD" tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/hbo-2-logo-png-transparent.png" group-title="Cine",Golden HD
-http://38.7.195.44:8000/play/a0be 
+http://181.78.233.81:8000/play/a075/index.m3u8
 #EXTINF:-1 tvg-id="Space HD" tvg-name="Space HD >2fa<" tvg-logo="https://e7.pngegg.com/pngimages/16/901/png-clipart-space-logo-television-channel-esporte-interativo-space-television-text.png" group-title="Cine",Space HD 
-
+http://45.160.12.200:8008/play/119
 #EXTINF:-1 tvg-id="TNT HD" tvg-name="TNT HD >2<" tvg-logo="https://w7.pngwing.com/pngs/109/114/png-transparent-tnt-logo-united-states-television-turner-broadcasting-system-united-states-television-text-logo.png" group-title="Cine",TNT HD 
-http://38.7.197.119:4000/play/a00m/index.m3u8
+http://45.160.12.200:8008/play/109
 #EXTINF:-1 tvg-id="TNT Series" tvg-name="TNT Series >2<" tvg-logo="https://w7.pngwing.com/pngs/220/98/png-transparent-logo-much-tnt-series-latin-america-design-television-text-logo.png" group-title="Cine",TNT Series 
-http://38.7.195.44:8000/play/a0fi
+http://45.160.12.200:8008/play/108
 #EXTINF:-1 tvg-id="Cinemax" tvg-name="Cinemax HD >2<" tvg-logo="https://download.logo.wine/logo/Cinemax/Cinemax-Logo.wine.png" group-title="Cine",Cinemax HD 
-http://38.7.195.44:8000/play/a0at 
+http://45.160.12.200:8008/play/112
 #EXTINF:-1 tvg-id="A&E HD" tvg-name="A&E HD >2<" tvg-logo="https://download.logo.wine/logo/A%26E_(Australian_TV_channel)/A%26E_(Australian_TV_channel)-Logo.wine.png" group-title="Cine",A&E HD  
-http://38.7.195.44:8000/play/a021
+http://45.160.12.200:8008/play/102
 #EXTINF:-1 tvg-id="FX" tvg-name="FX HD >2<" tvg-logo="https://www.pngkey.com/png/detail/302-3027373_fx-hd-logo-fx-hd-channel-logo.png" group-title="Cine",FX HD 
-http://38.7.195.44:8000/play/a03u
+http://45.160.12.200:8008/play/093
 #EXTINF:-1 tvg-id="" tvg-name="AMC" tvg-logo="https://www.pngfind.com/pngs/m/408-4089216_amc-channel-logo-transparent-hd-png-download.png" group-title="Cine",AMC HD 
-http://38.7.195.44:8000/play/a025
+http://45.160.12.200:8008/play/116
 #EXTINF:-1 tvg-id="" tvg-name="AMC" tvg-logo="https://seekvectorlogo.com/wp-content/uploads/2018/11/clover-network-inc-vector-logo.png" group-title="Cine",Clover Channel HD 
 #EXTINF:-1 tvg-id="TCM" tvg-name="TCM >2<" tvg-logo="https://www.totalmedios.com/img/noticias/2015/10/5630b70c44de9__838x390.jpg" group-title="Cine",TCM
-http://38.7.195.44:8000/play/a0g7 
+http://45.160.12.200:8008/play/110
 #EXTINF:-1 tvg-id="Warner Channel" tvg-name="Warner Channel HD" tvg-logo="https://e7.pngegg.com/pngimages/981/136/png-clipart-warner-bros-logo-wordmark-mgm-logo-television-text-thumbnail.png" group-title="Cine",Warner Channel HD
-http://38.7.195.44:8000/play/a025
+http://45.160.12.200:8008/play/081
 #EXTINF:-1 tvg-id="HBO Family" tvg-name="Universal channel" tvg-logo="https://brandslogos.com/wp-content/uploads/thumbs/hbo-family-logo-black-and-white.png" group-title="Cine",Universal Channel
-http://38.7.195.44:8000/play/a02g 
+http://45.160.12.200:8008/play/088
 #EXTINF:-1 tvg-id="Sony HD" tvg-name="Sony HD" tvg-logo="https://i.pinimg.com/originals/ae/b8/3c/aeb83cf64500a32d907a4c9db30a91c1.png" group-title="Cine",Sony HD
-http://38.7.195.44:8000/play/a0fy
+http://45.160.12.200:8008/play/085
 #EXTINF:-1 tvg-id="Sony HD" tvg-name="Sony HD" tvg-logo="https://i.pinimg.com/originals/ae/b8/3c/aeb83cf64500a32d907a4c9db30a91c1.png" group-title="Cine",Sony Movies
-
+http://45.160.12.200:8008/play/154
 #EXTINF:-1 tvg-id="" tvg-name="western" tvg-logo="https://i.ibb.co/jPLQbLtW/images.png" group-title="Cine",Western
-http://38.7.195.44:8000/play/a0bt
+
 #EXTINF:-1 tvg-id="" tvg-name="western" tvg-logo="https://i.ibb.co/jPLQbLtW/images.png" group-title="Cine",Del Oeste
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-63489eff90b96ef5e0eb3282/?X-Plex-Token=i3Vcs7xaCpeHHSatm4Ta
 
 -------------------------------------------------INFANTIL---------------------------------------------------------------------
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.ibb.co/WNZ35B8j/images.png" group-title="Infantil",Animash 
-http://38.7.195.44:8000/play/a0ce
+
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.ibb.co/WNZ35B8j/images.png" group-title="Infantil",Energeek
 https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=D3m0M3UCLWeb&PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fa/ETC_2016-actual.png" group-title="Infantil",ETC TV
 http://200.110.169.127:8000/play/a08m/index.m3u8
 #EXTINF:-1 tvg-id="Disney" tvg-name="Disney Channel HD >2<" tvg-logo="https://sincroguia-tv.expansion.com/uploads/images/d/i/s/disney-channel.jpg" group-title="Infantil",Disney Channel HD 
-http://38.7.195.44:8000/play/a053 
+http://45.160.12.200:8008/play/010
 #EXTINF:-1 tvg-id="Cartoon Network" tvg-name="Cartoon Network HD >2<" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fe/CARTOON_NETWORK_logo.png" group-title="Infantil",Cartoon Network HD 
-http://38.7.195.44:8000/play/a0g0
+http://45.160.12.200:8008/play/009
 #EXTINF:-1 tvg-id="Discovery Kids" tvg-name="Discovery Kids >2<" tvg-logo="https://banner2.cleanpng.com/20180708/vjl/kisspng-discovery-kids-television-channel-discovery-channe-zak-storm-5b42a3d63e27b7.2224971315310939742546.jpg" group-title="Infantil",Discovery Kids 
-http://181.78.88.113:9800/play/a0c0/index.m3u8
+http://45.160.12.200:8008/play/005
 #EXTINF:-1 tvg-id="Nick" tvg-name="Nick HD >2<" tvg-logo="https://e7.pngegg.com/pngimages/530/716/png-clipart-nickelodeon-logo-nick-jr-nick-play-nick-com-nickelodeon-text-orange.png" group-title="Infantil",Nick HD 
-http://38.7.195.44:8000/play/a03v
+http://45.160.12.200:8008/play/014
 #EXTINF:-1 tvg-id="Nick JR" tvg-name="Nick HD >2<" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_%28outline%29.svg/1200px-Nick_Jr._logo_2023_%28outline%29.svg.png" group-title="Infantil",Nick JR >1< HD 
-http://38.210.105.10:8000/play/a0h3/index.m3u8
+http://45.160.12.200:8008/play/011
 #EXTINF:-1 tvg-id="Nick JR" tvg-name="Nick HD >2<" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_%28outline%29.svg/1200px-Nick_Jr._logo_2023_%28outline%29.svg.png" group-title="Infantil",Nick JR HD 
 #EXTINF:-1 tvg-id="Disney Junior >2<" tvg-name="Disney Junior" tvg-logo="https://c0.klipartz.com/pngpicture/673/844/gratis-png-disney-junior-the-walt-disney-company-canal-de-television-disney-channel-pj-mask.png" group-title="Infantil",Disney Junior 
 #EXTINF:-1 tvg-id="Avatar La Leyenda de Aang" tvg-name="Avatar La Leyenda de Aang" tvg-logo="https://i.blogs.es/c510d0/avatar/840_560.jpg" group-title="Infantil",Avatar La Leyenda de Aang 24/7
@@ -170,9 +170,9 @@ https://jmp2.uk/plu-6870072ca9d5c45c3e9466f1.m3u8
 
 -----------------------------------------------ENTRETENCION-----------------------------------------------
 #EXTINF:-1 tvg-id="Home&Health" tvg-name="Home&Health >tv.pro<" tvg-logo="https://logodownload.org/wp-content/uploads/2020/06/discovery-home-and-health-logo-0.png" group-title="Entretención",Home&Health >2< 
-http://181.78.88.113:9800/play/a0eo/index.m3u8
+http://45.160.12.200:8008/play/171
 EXTINF:-1 tvg-id="Home&Health" tvg-name="Home&Health >tv.pro<" tvg-logo="https://logodownload.org/wp-content/uploads/2020/06/discovery-home-and-health-logo-0.png" group-title="Entretención",Home&Health
-http://38.210.105.10:8000/play/a0jh/index.m3u8
+http://167.250.223.26:9998/play/a03u/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TLC" tvg-logo="" group-title="Entretención",TLC
 http://200.110.169.127:8000/play/a08z/index.m3u8
 #EXTINF:-1 tvg-id="Discovery Channel HD" tvg-name="Discovery Channel HD >tv.pro<" tvg-logo="https://w7.pngwing.com/pngs/482/735/png-transparent-discovery-channel-television-channel-logo-television-show-others-television-globe-logo.png" group-title="Entretención",Discovery Channel >1< 
