@@ -13,7 +13,7 @@ http://167.249.29.104:8000/play/a0a2/index.m3u8
 #EXTINF:-1 tvg-id="Chilevision" tvg-name="CHV HD >3<" tvg-logo="https://images.seeklogo.com/logo-png/49/1/chilevision-logo-png_seeklogo-491155.png" group-title="Chile",CHV HD opc2
 http://45.4.3.177:9999/play/a0fs
 #EXTINF:-1 tvg-id="Chilevision" tvg-name="CHV HD >3<" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c7/CHV_Noticias_2018.png" group-title="Chile",CHV Contigo
-http://38.7.197.119:4000/play/a007/index.m3u8
+
 #EXTINF:-1 tvg-id="Canal 13" tvg-name="Canal 13 HD >3<" tvg-logo="https://w7.pngwing.com/pngs/566/327/png-transparent-canal-13-logo-chile-television-front-and-back-covers-television-text-trademark.png" group-title="Chile",Canal 13 HD
 http://45.4.3.177:9999/play/13mundo
 #EXTINF:-1 tvg-id="Canal 13" tvg-name="Canal 13 HD >3<" tvg-logo="https://w7.pngwing.com/pngs/566/327/png-transparent-canal-13-logo-chile-television-front-and-back-covers-television-text-trademark.png" group-title="Chile",Canal 13 HD >Opc 2<
@@ -22,15 +22,15 @@ https://redirector.dps.live/hls/13cl/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="13 Cultura" tvg-name="13 Cultura" tvg-logo="https://cdn.m3u.cl/logo/1193_13_Cultura.png" group-title="Chile",13 Cultura
 https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
 #EXTINF:-1 tvg-id="TVN" tvg-name="TVN HD >2<" tvg-logo="https://logos-world.net/wp-content/uploads/2023/04/Television-Nacional-de-Chile-Logo-2016.png" group-title="Chile",TVN HD
-http://45.160.12.200:8008/play/064
+http://45.4.3.177:9999/play/a0fr
 #EXTINF:-1 tvg-id="TVN" tvg-name="TVN HD >2<" tvg-logo="https://logos-world.net/wp-content/uploads/2023/04/Television-Nacional-de-Chile-Logo-2016.png" group-title="Chile",TVN HD >Opc 2<
 http://38.7.197.119:4000/play/a01n/index.m3u8 
 #EXTINF:-1 tvg-id="La Red" tvg-name="La Red HD >2<" tvg-logo="https://i.ibb.co/CPv2QrY/images.png" group-title="Chile",La Red HD
-http://45.160.12.200:8008/play/062
+http://45.4.3.177:9999/play/a0fq
 #EXTINF:-1 tvg-id="La Red" tvg-name="La Red HD >2<" tvg-logo="https://i.ibb.co/CPv2QrY/images.png" group-title="Chile",La Red HD >Opc 2<
 
 #EXTINF:-1 tvg-id="TV+" tvg-name="TV+ HD >3<" tvg-logo="https://tvdaldia.cl/CDN/media/epg/canales/tvmas.png" group-title="Chile",TV+ HD
-http://45.160.12.200:8008/play/063
+http://38.7.197.119:4000/play/a01e/index.m3u8
 #EXTINF:-1 tvg-id="TV+" tvg-name="TV+ HD >3<" tvg-logo="https://tvdaldia.cl/CDN/media/epg/canales/tvmas.png" group-title="Chile",TV+ HD >Opc 2<
 #EXTINF:-1 tvg-id="TV+" tvg-name="TVMas2" tvg-logo="https://iili.io/KXgAR6u.th.png" group-title="Chile",TVMAS2
 http://167.249.29.106:8000/play/a04r/index.m3u8
